@@ -1,0 +1,34 @@
+{
+	"bundles": [
+		{
+			"id": "minimal",
+			"display_name": "Minimal",
+			"description": "Essential document tools",
+			"plugins": ["docgen"]
+		},
+		{
+			"id": "basic",
+			"display_name": "Basic (Recommended)",
+			"description": "Document processing, text extraction, and AI assistant",
+			"plugins": ["docgen", "text-extractor"],
+			"recommended": true
+		},
+		{
+			"id": "recognition",
+			"display_name": "Recognition Suite",
+			"description": "Full document recognition and analysis",
+			"plugins": ["reco", "vim-parser", "text-extractor", "docgen", "table-detector"]
+		},
+		{
+			"id": "full",
+			"display_name": "Full Ecosystem",
+			"description": "All available plugins",
+			"plugins": [
+				"docgen", "text-extractor", "vim-parser", "reco",
+				"fulltext", "table-detector", "vox", "scraper",
+				"m365-extractor", "redmine", "youtube", "crawler",
+				"query", "cloud-provider-integration", "test-suite"
+			]
+		}
+	]
+}
